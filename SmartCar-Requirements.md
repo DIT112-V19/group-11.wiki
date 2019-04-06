@@ -10,10 +10,12 @@
 5. The system shall be able to send commands to the RC car (arduino)
 6. The system shall be able to detect obstacles within 30 cm of the sensor
 7. The system shall be able to stop itself from moving when detecting something within 15cm of the sensor
-8. 
+8. The system shall be able to move left, right, forwards and backwards
+
 
 
 ### Non-Functional Requirements (quality)
-1. The driver should be able to connect to the car rapitdly (less then 20 seconds)
+1. The driver should be able to connect to the car rapidly (less than 20 seconds)
 2. The driver should be able to connect to the car easily 
 3. The system shall respond within an acceptable time to prevent collision
+4. The system shall respond within an acceptable time to move
