@@ -11,6 +11,7 @@
 6. The system shall be able to detect obstacles within 30 cm of the sensor
 7. The system shall be able to stop itself from moving when detecting something within 15cm of the sensor
 8. The system shall be able to move left, right, forwards and backwards
+9. The system shall be able to show distances to objects from the car
 
 
 
